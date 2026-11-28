@@ -1,0 +1,16 @@
+# Compiled binaries and object files
+registration
+*.o
+*.d
+*.out
+
+# Editor and OS files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.DS_Store
+
+# Runtime logs (keep results/*.csv!)
+audit.txt
