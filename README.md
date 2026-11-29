@@ -55,7 +55,7 @@ make clean    # Removes binaries, object files, audit.txt, and leftover IPC obje
 
 ## Team Division (3 Members)
 
-1. **Md. Hasibul Alom (Core Infrastructure, IPC, Monitor Library & Invariants):**
+1. **Md. Hasibul Alam (Core Infrastructure, IPC, Monitor Library & Invariants):**
    - `.gitignore`, `Makefile`, `README.md`, `include/common.h`, `include/monitor.h`
    - `src/monitor.c` (Hoare signal-and-wait monitor library + sem-op counter)
    - `src/ipc.c` (POSIX shm, POSIX unnamed semaphore, System V semaphore set, `/tmp/cse325_g5_audit` FIFO, signal/exit cleanup)
